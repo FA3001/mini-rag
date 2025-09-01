@@ -1,0 +1,5 @@
+If you need to keep the imports in controllers/__init__.py
+ for convenience (e.g., to allow from controllers import DataController), 
+you can delay the import of DataController to avoid the circular dependency. 
+One way is to move the import inside a function or method 
+where DataController is needed, but this is less common in this context.
